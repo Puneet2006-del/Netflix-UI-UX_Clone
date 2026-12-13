@@ -3,7 +3,7 @@
 This is a simple **Netflix Clone** created using **HTML** and **CSS**.  
 It replicates the basic UI of Netflix including the landing page, navigation bar, banner section, and movie thumbnails.
 
-## 🛠️ Built With
+## 🛠️ Built with These Technologies
 - HTML5
 - CSS3
 
